@@ -1,0 +1,7 @@
+{
+  "versionCode": 6,
+  "versionName": "1.5",
+  "apkUrl": "https://raw.githubusercontent.com/Zzzsfrefg/tv-traffic-guard/main/TvTrafficGuard.apk.b64",
+  "notes": "悬浮窗可关背景框、特小尺寸、贴边与遥控器微调位置、只显示箭头、文字颜色与透明度可调；新增检查更新，以后可在电视上直接升级。",
+  "sha256": "e5bf0206ddd19a71ee168819e1b97d82d7c5f32c6ad4fd7edbb21822ff0cc5dc"
+}
