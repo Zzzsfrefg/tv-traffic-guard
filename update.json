@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
+  "versionCode": 10,
+  "versionName": "1.9",
   "apkUrl": "https://raw.githubusercontent.com/Zzzsfrefg/tv-traffic-guard/main/TvTrafficGuard.apk.b64",
-  "notes": "翻页改顺滑了：慢慢滑、不跳格，选项不会再显示不全（外观分栏预览和固定页签保留）；新增更新红点提醒：有新版时「帮助」页签会亮红点，不弹窗打扰。其他功能不变。",
-  "sha256": "62ae8085d8d762b1e8f5e17350565bf48e86bc1d48ea8e1186a3bd4b811afaf7"
+  "notes": "按老板的方案修翻页：标题和页签那一行不再固定，翻页时跟着滚走，内容占满整个屏幕；应用排行每个应用都能选，上下键一个一个慢慢翻，每行都显示全、不跳行。总览/日志/帮助的每张卡也都可选，逐格翻看。外观预览和更新红点保留。",
+  "sha256": "08459471f8f5d4f6b7cb47abd5524957e8e85640a8133dd3b12f23f08c6af6e0"
 }
