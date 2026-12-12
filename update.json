@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "1.9",
+  "versionCode": 11,
+  "versionName": "1.10",
   "apkUrl": "https://raw.githubusercontent.com/Zzzsfrefg/tv-traffic-guard/main/TvTrafficGuard.apk.b64",
-  "notes": "按老板的方案修翻页：标题和页签那一行不再固定，翻页时跟着滚走，内容占满整个屏幕；应用排行每个应用都能选，上下键一个一个慢慢翻，每行都显示全、不跳行。总览/日志/帮助的每张卡也都可选，逐格翻看。外观预览和更新红点保留。",
-  "sha256": "08459471f8f5d4f6b7cb47abd5524957e8e85640a8133dd3b12f23f08c6af6e0"
+  "notes": "修文字显示不全：每页最下面的「说明」和外观页预览小图下面的文字说明之前会跑出屏幕右边被截断，现在自动换行、完整显示，方向键也能选到最下面看全。其他功能不变。",
+  "sha256": "43d450cc62ddd69f84774b5ab7fd27c0239af1c28755cd2ee53eba065c227af8"
 }
