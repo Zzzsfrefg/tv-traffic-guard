@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "1.10",
+  "versionCode": 12,
+  "versionName": "1.11",
   "apkUrl": "https://raw.githubusercontent.com/Zzzsfrefg/tv-traffic-guard/main/TvTrafficGuard.apk.b64",
-  "notes": "修文字显示不全：每页最下面的「说明」和外观页预览小图下面的文字说明之前会跑出屏幕右边被截断，现在自动换行、完整显示，方向键也能选到最下面看全。其他功能不变。",
-  "sha256": "43d450cc62ddd69f84774b5ab7fd27c0239af1c28755cd2ee53eba065c227af8"
+  "notes": "三处改进：外观页左边预览最下面的授权文字不再被截断，完整显示；每页最下面的小「说明」不再是可选项，最下面可选的就是「回到顶部」，翻到底说明照样看得全；新功能：真上行接近报警线（达到报警线的80%）时，悬浮窗的真上行数字和前面的小圆点会变红提醒，没接近时颜色不变。其他功能不变。",
+  "sha256": "b5a1570de80f4ecddad6a6061caa291f35c70ee820e57f7a1ffb1dc0f8531661"
 }
