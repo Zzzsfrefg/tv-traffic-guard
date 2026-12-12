@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
+  "versionCode": 8,
+  "versionName": "1.7",
   "apkUrl": "https://raw.githubusercontent.com/Zzzsfrefg/tv-traffic-guard/main/TvTrafficGuard.apk.b64",
-  "notes": "去掉界面顶部黑色标题栏，背景铺满全屏，看着更清爽；其他功能不变。",
-  "sha256": "59a922dac68e8b7582c1ef6542f21671f0b31df70e1b12438f0cada5197cf315"
+  "notes": "外观页改成左右分栏：左边效果预览一直都在，调右边选项马上能看到变化；修复在应用排行等页面往上翻到顶会自动跳到总览的问题；翻页改成平滑滑动，不再一格一跳。其他功能不变。",
+  "sha256": "8a9a8b5623e44ce7f384acbb2cfa8a7f4af47ed9910339cb68d7229949da191f"
 }
