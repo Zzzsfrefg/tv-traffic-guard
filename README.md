@@ -1,7 +1,7 @@
 # 电视流量守卫
 
 盯着电视有没有偷偷往外传数据的 Android TV 小工具（包名
-`com.hg.tvtrafficguard`，当前版本 v1.9）。
+`com.hg.tvtrafficguard`，当前版本 v1.10）。
 
 ## 它做什么
 
